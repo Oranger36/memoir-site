@@ -535,13 +535,13 @@
         "note": "11-27 CX356 HKG T1–NKG T2（国泰经济舱 10:30–13:00）；南京丽思卡尔顿 11.27–30"
       },
       {
-        "place": "深圳 → 北京 → 哈尔滨",
+        "place": "深圳 → 北京 → 哈尔滨 → 深圳",
         "country": "中国",
         "region": "广东 · 北京 · 黑龙江",
         "date": "2026-12-02",
         "year": 2026,
         "status": "work",
-        "note": "HU7702 SZX T3–PEK T2 07:30；CA1639 PEK T3–HRB T2 20:35"
+        "note": "HU7702 SZX T3–PEK T2 07:30；CA1639 PEK T3–HRB T2 20:35；12-05 CZ6273 HRB T2–SZX T3 08:55"
       },
       {
         "place": "香港",

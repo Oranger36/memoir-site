@@ -361,13 +361,13 @@
             "note": "出差报销；2025-07-28 长春/哈尔滨香格里拉；齐齐哈尔·大庆·富裕；另有 07 青岛、长沙、北京分夹"
           },
           {
-            "place": "深圳 → 北京 → 哈尔滨",
+            "place": "深圳 → 北京 → 哈尔滨 → 深圳",
             "country": "中国",
             "region": "广东 · 北京 · 黑龙江",
             "date": "2026-12-02",
             "year": 2026,
             "status": "work",
-            "note": "HU7702 SZX T3–PEK T2 07:30；CA1639 PEK T3–HRB T2 20:35"
+            "note": "HU7702 SZX T3–PEK T2 07:30；CA1639 PEK T3–HRB T2 20:35；12-05 CZ6273 HRB T2–SZX T3 08:55"
           },
           {
             "place": "黑龙江",
@@ -824,13 +824,13 @@
             "note": "HU7736 CGO–SZX 11.25（接 HU7733 11.23）"
           },
           {
-            "place": "深圳 → 北京 → 哈尔滨",
+            "place": "深圳 → 北京 → 哈尔滨 → 深圳",
             "country": "中国",
             "region": "广东 · 北京 · 黑龙江",
             "date": "2026-12-02",
             "year": 2026,
             "status": "work",
-            "note": "HU7702 SZX T3–PEK T2 07:30；CA1639 PEK T3–HRB T2 20:35"
+            "note": "HU7702 SZX T3–PEK T2 07:30；CA1639 PEK T3–HRB T2 20:35；12-05 CZ6273 HRB T2–SZX T3 08:55"
           },
           {
             "place": "广东",
@@ -1188,13 +1188,13 @@
             "note": "11-11 CX312 HKG–PEK（差旅壹号改签，国泰经济舱 17:05–20:30）；北京中国大饭店；11-15 CX337 PEK T3–HKG T1（差旅壹号出票，国泰经济舱 19:30–23:15）"
           },
           {
-            "place": "深圳 → 北京 → 哈尔滨",
+            "place": "深圳 → 北京 → 哈尔滨 → 深圳",
             "country": "中国",
             "region": "广东 · 北京 · 黑龙江",
             "date": "2026-12-02",
             "year": 2026,
             "status": "work",
-            "note": "HU7702 SZX T3–PEK T2 07:30；CA1639 PEK T3–HRB T2 20:35"
+            "note": "HU7702 SZX T3–PEK T2 07:30；CA1639 PEK T3–HRB T2 20:35；12-05 CZ6273 HRB T2–SZX T3 08:55"
           },
           {
             "place": "北京",
@@ -1907,13 +1907,13 @@
         "note": "11-27 CX356 HKG T1–NKG T2（国泰经济舱 10:30–13:00）；南京丽思卡尔顿 11.27–30"
       },
       {
-        "place": "深圳 → 北京 → 哈尔滨",
+        "place": "深圳 → 北京 → 哈尔滨 → 深圳",
         "country": "中国",
         "region": "广东 · 北京 · 黑龙江",
         "date": "2026-12-02",
         "year": 2026,
         "status": "work",
-        "note": "HU7702 SZX T3–PEK T2 07:30；CA1639 PEK T3–HRB T2 20:35"
+        "note": "HU7702 SZX T3–PEK T2 07:30；CA1639 PEK T3–HRB T2 20:35；12-05 CZ6273 HRB T2–SZX T3 08:55"
       },
       {
         "place": "香港",
