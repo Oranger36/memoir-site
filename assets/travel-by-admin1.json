@@ -1209,6 +1209,15 @@
             "place": "北京",
             "country": "中国",
             "region": "北京",
+            "date": "2026-12-16",
+            "year": 2026,
+            "status": "work",
+            "note": "北京香格里拉 12.16–17；北京嘉里大酒店"
+          },
+          {
+            "place": "北京",
+            "country": "中国",
+            "region": "北京",
             "date": "2022",
             "year": 2022,
             "status": "visited",
@@ -1932,6 +1941,15 @@
         "year": 2026,
         "status": "work",
         "note": "CX336 HKG T1 14:50–PEK 18:15"
+      },
+      {
+        "place": "北京",
+        "country": "中国",
+        "region": "北京",
+        "date": "2026-12-16",
+        "year": 2026,
+        "status": "work",
+        "note": "北京香格里拉 12.16–17；北京嘉里大酒店"
       },
       {
         "place": "香港",
