@@ -590,6 +590,15 @@
             "place": "上海",
             "country": "中国",
             "region": "上海",
+            "date": "2026-12-31",
+            "year": 2026,
+            "status": "work",
+            "note": "上海静安洲际行政公寓 12.31–1.1"
+          },
+          {
+            "place": "上海",
+            "country": "中国",
+            "region": "上海",
             "date": "2022",
             "year": 2022,
             "status": "visited",
@@ -1950,6 +1959,15 @@
         "year": 2026,
         "status": "work",
         "note": "上海豫园万丽 12.27–28"
+      },
+      {
+        "place": "上海",
+        "country": "中国",
+        "region": "上海",
+        "date": "2026-12-31",
+        "year": 2026,
+        "status": "work",
+        "note": "上海静安洲际行政公寓 12.31–1.1"
       },
       {
         "place": "香港",
